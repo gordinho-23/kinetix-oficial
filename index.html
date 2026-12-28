@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kinetix 1.0.0</title>
+<meta name="description" content="See what is using your PC, close it, and clean up Windows. Free download for Windows 10 and 11.">
+<meta property="og:title" content="Kinetix 1.0.0"><meta property="og:description" content="See what is using your PC, close it, and clean up Windows. Free download.">
+<meta name="theme-color" content="#0b0b0d">
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<style>
+@font-face{font-family:Titulos;src:url(titulos.woff2);font-weight:100 900;font-stretch:62% 125%;font-style:italic;font-display:swap}
+@font-face{font-family:Texto;src:url(texto.woff2);font-weight:200 800;font-display:swap}
+:root{color-scheme:dark;--negro:#0b0b0d;--panel:#151518;--borde:#2d2d33;--suave:#b7b9c2;--amarillo:#ffd60a}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{background:var(--negro);color:#fff;font:500 18px/1.6 Texto,'Segoe UI',sans-serif;overflow-x:hidden}
+.c{max-width:1160px;margin:auto;padding-inline:24px}
+h1,h2{font-weight:800;letter-spacing:-.035em;line-height:1.06;text-wrap:balance}
+h1{font-size:clamp(42px,6.6vw,80px);max-width:11ch}
+h2{font-size:clamp(30px,3.9vw,46px)}
+h3{font-size:20px;letter-spacing:-.01em}
+p{color:var(--suave);max-width:54ch;text-wrap:pretty}
+a{color:#fff;text-underline-offset:4px}
+img,svg{display:block}
+:focus-visible{outline:3px solid var(--amarillo);outline-offset:3px}
+
+header{display:flex;align-items:center;gap:10px;padding-block:20px}
+header img{width:46px}
+.marca{font:italic 800 24px Titulos,sans-serif;font-stretch:112%;letter-spacing:-.01em;margin-right:auto}
+header :is(a,button){display:inline-flex;align-items:center;gap:9px;min-height:44px;padding:0 15px;border:1px solid var(--borde);border-radius:10px;background:none;color:#fff;font:700 15px Texto,sans-serif;text-decoration:none;cursor:pointer}
+header :is(a,button):hover{border-color:var(--amarillo)}
+header a img{width:22px}
+
+.inicio{position:relative;padding-block:64px 0}
+.k{position:absolute;z-index:-1;right:-9%;top:-70px;width:min(56%,680px);opacity:.13;overflow:visible}
+.inicio p{font-size:20px;margin:22px 0 32px;max-width:46ch}
+.bajar{display:inline-flex;align-items:center;gap:13px;min-height:64px;padding:0 30px;border-radius:14px;background:var(--amarillo);color:var(--negro);font-size:20px;font-weight:800;letter-spacing:-.01em;text-decoration:none;transition:transform .15s,background .15s}
+.bajar:hover{background:#ffe352;transform:translateY(-2px)}
+.bajar svg{width:22px}
+.nota{display:block;margin-top:15px;color:var(--suave);font-size:15.5px}
+.foto{width:100%;height:auto;border:1px solid var(--borde);border-radius:14px;background:var(--panel)}
+.inicio figure{margin-top:60px}
+figcaption{margin-top:12px;color:var(--suave);font-size:14.5px}
+
+.bloque{display:grid;grid-template-columns:4fr 7fr;gap:56px;align-items:center;margin-top:120px}
+.bloque p{margin-top:18px}
+.juegos{margin-top:120px}
+.juegos p{margin-top:18px}
+.tiendas{display:flex;flex-wrap:wrap;gap:4px 30px;margin-top:30px;padding:0;list-style:none;font:italic 800 clamp(24px,3.7vw,42px)/1.25 Titulos,sans-serif;font-stretch:112%;color:#fff}
+
+.descarga{margin-top:130px;background:var(--amarillo);color:var(--negro)}
+.descarga .c{display:grid;grid-template-columns:1fr 1fr;gap:56px;padding-block:80px}
+.descarga p{color:#2c2703;margin:16px 0 30px}
+.descarga .bajar{background:var(--negro);color:#fff}
+.descarga .bajar:hover{background:#26262b}
+.descarga .nota{color:#2c2703}
+.descarga :focus-visible{outline-color:var(--negro)}
+ol{padding-left:24px;font-weight:600}
+ol li+li{margin-top:15px}
+ol li{padding-left:8px}
+ol li::marker{font-weight:800}
+
+.avisos{display:grid;grid-template-columns:1fr 1fr;gap:44px 56px;margin-top:100px}
+.avisos p{margin-top:9px}
+.avisos a{color:var(--amarillo)}
+code{display:block;margin-top:10px;font:500 14px/1.5 Consolas,monospace;color:var(--suave);overflow-wrap:anywhere}
+footer.c{display:flex;flex-wrap:wrap;gap:12px 30px;justify-content:space-between;margin:100px auto 0;padding-block:28px;border-top:1px solid var(--borde);color:var(--suave);font-size:15px}
+@media(max-width:820px){
+  .bloque,.descarga .c,.avisos{grid-template-columns:1fr;gap:30px}
+  .bloque,.juegos{margin-top:84px}
+  .inicio{padding-top:34px}.inicio figure{margin-top:44px}
+  .k{width:92%;right:-34%;top:0}
+  .descarga{margin-top:90px}.descarga .c{padding-block:56px}
+}
+@media(max-width:480px){header a span{display:none}.bajar{width:100%;justify-content:center;padding:0 16px;font-size:18px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.bajar{transition:none}}
+</style>
+</head>
+<body>
+<header class="c">
+  <img src="logo.svg" alt="" width="46" height="46"><span class="marca">Kinetix</span>
+  <a href="https://discord.gg/4r8xmn62BQ" aria-label="Discord"><img src="discord.png" alt="" width="22" height="16"><span>Discord</span></a>
+  <button id="idioma" type="button"></button>
+</header>
+<main>
+  <section class="c inicio">
+    <svg class="k" viewBox="80 118 350 276" aria-hidden="true"><g transform="translate(256 256) scale(.92) translate(-243.9 -256) skewX(-10)"><path fill="#fff" d="M126 112H210V400H126ZM232 256H330L452 400H352Z"/><path fill="#ffd60a" d="M352 112H452L330 256H232Z"/></g></svg>
+    <h1 data-t="h"></h1>
+    <p data-t="sub"></p>
+    <a class="bajar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M6.500 10.500 12 16l5.500-5.500M5 20.500h14"/></svg><span data-t="bajar"></span></a>
+    <small class="nota" data-t="nota"></small>
+    <figure><img class="foto" data-f="uso" width="1800" height="1125" alt=""><figcaption data-t="ejemplo"></figcaption></figure>
+  </section>
+
+  <section class="c bloque">
+    <div><h2 data-t="a1"></h2><p data-t="a2"></p><p data-t="a3"></p></div>
+    <img class="foto" data-f="optimizar" width="1800" height="1125" alt="" loading="lazy">
+  </section>
+
+  <section class="c juegos">
+    <h2 data-t="b1"></h2><p data-t="b2"></p>
+    <ul class="tiendas"><li>Steam</li><li>Epic</li><li>Riot</li><li>Roblox</li><li>Xbox</li><li>EA</li><li>Ubisoft</li><li>Battle.net</li><li>GOG</li><li>Rockstar</li></ul>
+  </section>
+
+  <section class="descarga" id="descargar"><div class="c">
+    <div><h2 data-t="c1"></h2><p data-t="c2"></p><a class="bajar"><span data-t="bajar"></span></a><small class="nota" data-t="nota"></small></div>
+    <ol><li data-t="d1"></li><li data-t="d2"></li><li data-t="d3"></li></ol>
+  </div></section>
+
+  <section class="c avisos">
+    <div><h3 data-t="e1"></h3><p data-t="e2"></p></div>
+    <div><h3 data-t="f1"></h3><p data-t="f2"></p></div>
+    <div><h3 data-t="g1"></h3><p data-t="g2"></p><code>9d8efc1d3900a4f74a0f9cf39230e159d73eb625edd9a7ae5a3e4a8df7dd5da5</code></div>
+    <div><h3 data-t="i1"></h3><p><span data-t="i2"></span> <a href="https://discord.gg/4r8xmn62BQ" data-t="i3"></a></p></div>
+  </section>
+</main>
+<footer class="c"><span>© 2027 Kinetix</span><span data-t="pie"></span></footer>
+<script>
+// Al sacar una versión nueva, cambia estas dos líneas y el código SHA-256 de más arriba
+const VERSION = '1.0.0', TAMANO = '106 MB';
+// Textos: [inglés, español]
+const T = {
+  h: ['See what’s using your PC. Clean up the rest.', 'Mira qué usa tu PC. Limpia lo que sobra.'],
+  sub: ['Kinetix shows how much CPU, RAM and GPU each app takes, lets you close it, and puts Windows cleanup and gaming settings in one place.', 'Kinetix muestra cuánta CPU, RAM y GPU gasta cada app, te deja cerrarla y junta la limpieza y los ajustes para jugar de Windows en un solo lugar.'],
+  bajar: [`Download Kinetix ${VERSION}`, `Descargar Kinetix ${VERSION}`],
+  nota: [`Free. Windows 10 and 11, 64-bit. ${TAMANO}. No installation needed.`, `Gratis. Windows 10 y 11 de 64 bits. ${TAMANO}. No necesita instalación.`],
+  ejemplo: ['The Resource usage page, shown with example data.', 'La página Uso de recursos, con datos de ejemplo.'],
+  a1: ['One click per fix', 'Un clic por ajuste'],
+  a2: ['Clear old temp files, turn off background recording, remove Windows suggestions and more. You choose each one; nothing runs on its own.', 'Borra temporales viejos, apaga la grabación en segundo plano, quita las sugerencias de Windows y más. Tú eliges cada uno; nada se ejecuta solo.'],
+  a3: ['Many settings have a Revert button, and the risky ones ask you to confirm first.', 'Muchos ajustes tienen un botón Revertir, y los que tienen riesgo te piden confirmar antes.'],
+  b1: ['Your installed games in one place', 'Tus juegos instalados en un solo lugar'],
+  b2: ['Kinetix finds the games on your PC, shows how much space they take and opens them for you. While you play, it can switch Windows to high performance and switch it back when you’re done.', 'Kinetix encuentra los juegos de tu PC, muestra cuánto espacio ocupan y los abre. Mientras juegas puede poner Windows en alto rendimiento y volver a tu plan al terminar.'],
+  c1: ['Get Kinetix', 'Descarga Kinetix'],
+  c2: ['One file. Download it, open it, done.', 'Un solo archivo. Lo descargas, lo abres y listo.'],
+  d1: ['Download Kinetix.exe and open it.', 'Descarga Kinetix.exe y ábrelo.'],
+  d2: ['Go to Backups and create a restore point. For this step, right-click Kinetix.exe and choose Run as administrator.', 'Entra a Copias de seguridad y crea un punto de restauración. Para este paso, haz clic derecho en Kinetix.exe y elige Ejecutar como administrador.'],
+  d3: ['Pick the settings you want.', 'Elige los ajustes que quieras.'],
+  e1: ['Windows may show a warning', 'Windows puede mostrar un aviso'],
+  e2: ['Kinetix is new and isn’t digitally signed yet, so Windows may say it doesn’t recognize the app. If you downloaded it from this page and want to continue, choose More info, then Run anyway.', 'Kinetix es nueva y todavía no tiene firma digital, así que Windows puede decir que no la reconoce. Si la descargaste de esta página y quieres seguir, elige Más información y luego Ejecutar de todas formas.'],
+  f1: ['What it connects to', 'A qué se conecta'],
+  f2: ['Kinetix has no account and doesn’t send us your data. It goes online to get game covers from the Steam, Microsoft and Epic stores, and when you run the ping test or open Discord.', 'Kinetix no pide cuenta ni nos envía tus datos. Usa internet para traer portadas de juegos de las tiendas de Steam, Microsoft y Epic, y cuando haces el test de ping o abres Discord.'],
+  g1: ['Check your file', 'Comprueba tu archivo'],
+  g2: ['This is the SHA-256 code of the official Kinetix.exe. If yours is different, don’t open it.', 'Este es el código SHA-256 del Kinetix.exe oficial. Si el tuyo es distinto, no lo abras.'],
+  i1: ['Need help?', '¿Necesitas ayuda?'], i2: ['Open a ticket in our server.', 'Abre un ticket en nuestro servidor.'], i3: ['Join the Discord', 'Entrar al Discord'],
+  pie: ['Not affiliated with Microsoft, Valve, Epic Games, Riot Games or any other game company.', 'Sin relación con Microsoft, Valve, Epic Games, Riot Games ni ninguna otra empresa de juegos.']
+};
+const ALT = { uso: ['Kinetix listing apps with their CPU, RAM and GPU use and a Close button', 'Kinetix con la lista de apps, su uso de CPU, RAM y GPU y un botón Cerrar'], optimizar: ['The Optimize page with Run and Revert buttons', 'La página Optimizar con botones Ejecutar y Revertir'] };
+const $$ = s => document.querySelectorAll(s);
+let es = (navigator.language || 'en').startsWith('es');
+function pintar() {
+  document.documentElement.lang = es ? 'es' : 'en';
+  $$('[data-t]').forEach(e => e.textContent = T[e.dataset.t][+es]);
+  $$('[data-f]').forEach(e => { e.src = e.dataset.f + (es ? '-es' : '-en') + '.webp'; e.alt = ALT[e.dataset.f][+es]; });
+  document.getElementById('idioma').textContent = es ? 'English' : 'Español';
+}
+document.getElementById('idioma').onclick = () => { es = !es; pintar(); };
+pintar();
+// En GitHub Pages se descarga el .exe adjunto a la versión v1.0.0 (Releases). En otro hosting, el que está junto a esta página.
+const { hostname, pathname } = location;
+const descarga = hostname.endsWith('.github.io')
+  ? `https://github.com/${hostname.split('.')[0]}/${pathname.split('/')[1] || hostname}/releases/download/v${VERSION}/Kinetix.exe`
+  : 'Kinetix.exe';
+$$('.bajar').forEach(a => a.href = descarga);
+</script>
+</body>
+</html>
