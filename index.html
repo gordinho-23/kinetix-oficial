@@ -2,9 +2,9 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Kinetix 1.0.0</title>
+<title>Kinetix 1.0.1</title>
 <meta name="description" content="See what is using your PC, close it, and clean up Windows. Free download for Windows 10 and 11.">
-<meta property="og:title" content="Kinetix 1.0.0"><meta property="og:description" content="See what is using your PC, close it, and clean up Windows. Free download.">
+<meta property="og:title" content="Kinetix 1.0.1"><meta property="og:description" content="See what is using your PC, close it, and clean up Windows. Free download.">
 <meta name="theme-color" content="#0b0b0d">
 <link rel="icon" href="logo.svg" type="image/svg+xml">
 <style>
@@ -65,6 +65,7 @@ ol li::marker{font-weight:800}
 .avisos a{color:var(--amarillo)}
 code{display:block;margin-top:10px;font:500 14px/1.5 Consolas,monospace;color:var(--suave);overflow-wrap:anywhere}
 footer.c{display:flex;flex-wrap:wrap;gap:12px 30px;justify-content:space-between;margin:100px auto 0;padding-block:28px;border-top:1px solid var(--borde);color:var(--suave);font-size:15px}
+footer nav{display:flex;gap:22px}footer a{color:inherit}
 @media(max-width:820px){
   .bloque,.descarga .c,.avisos{grid-template-columns:1fr;gap:30px}
   .bloque,.juegos{margin-top:84px}
@@ -109,15 +110,15 @@ footer.c{display:flex;flex-wrap:wrap;gap:12px 30px;justify-content:space-between
 
   <section class="c avisos">
     <div><h3 data-t="e1"></h3><p data-t="e2"></p></div>
-    <div><h3 data-t="f1"></h3><p data-t="f2"></p></div>
-    <div><h3 data-t="g1"></h3><p data-t="g2"></p><code>9d8efc1d3900a4f74a0f9cf39230e159d73eb625edd9a7ae5a3e4a8df7dd5da5</code></div>
+    <div><h3 data-t="f1"></h3><p data-t="f2"></p><p><a class="priv" data-t="f3"></a></p></div>
+    <div><h3 data-t="g1"></h3><p data-t="g2"></p><code>3cf4c21b109f42ffbb8af695d616797ab564525964d52f2504728dedae64f5c9</code></div>
     <div><h3 data-t="i1"></h3><p><span data-t="i2"></span> <a href="https://discord.gg/4r8xmn62BQ" data-t="i3"></a></p></div>
   </section>
 </main>
-<footer class="c"><span>© 2027 Kinetix</span><span data-t="pie"></span></footer>
+<footer class="c"><span>© 2027 Kinetix</span><nav><a class="term" data-t="terminos"></a><a class="priv" data-t="privacidad"></a></nav><span data-t="pie"></span></footer>
 <script>
-// Al sacar una versión nueva, cambia estas dos líneas y el código SHA-256 de más arriba
-const VERSION = '1.0.0', TAMANO = '106 MB';
+// Al sacar una versión nueva, cambia estas dos líneas, el título y el código SHA-256 de más arriba
+const VERSION = '1.0.1', TAMANO = '105 MB';
 // Textos: [inglés, español]
 const T = {
   h: ['See what’s using your PC. Clean up the rest.', 'Mira qué usa tu PC. Limpia lo que sobra.'],
@@ -138,24 +139,27 @@ const T = {
   e1: ['Windows may show a warning', 'Windows puede mostrar un aviso'],
   e2: ['Kinetix is new and isn’t digitally signed yet, so Windows may say it doesn’t recognize the app. If you downloaded it from this page and want to continue, choose More info, then Run anyway.', 'Kinetix es nueva y todavía no tiene firma digital, así que Windows puede decir que no la reconoce. Si la descargaste de esta página y quieres seguir, elige Más información y luego Ejecutar de todas formas.'],
   f1: ['What it connects to', 'A qué se conecta'],
-  f2: ['Kinetix has no account and doesn’t send us your data. It goes online to get game covers from the Steam, Microsoft and Epic stores, and when you run the ping test or open Discord.', 'Kinetix no pide cuenta ni nos envía tus datos. Usa internet para traer portadas de juegos de las tiendas de Steam, Microsoft y Epic, y cuando haces el test de ping o abres Discord.'],
+  f2: ['You can use Kinetix without an account. If you sign in, it connects to Discord, or to Firebase (by Google) if you use an email. It also goes online to get game covers from the Steam, Microsoft and Epic stores, and when you run the ping test.', 'Puedes usar Kinetix sin cuenta. Si inicias sesión, se conecta con Discord, o con Firebase (de Google) si usas un correo. También usa internet para traer portadas de juegos de las tiendas de Steam, Microsoft y Epic, y cuando haces el test de ping.'],
+  f3: ['Read the privacy policy', 'Leer la privacidad'], terminos: ['Terms', 'Términos'], privacidad: ['Privacy', 'Privacidad'],
   g1: ['Check your file', 'Comprueba tu archivo'],
   g2: ['This is the SHA-256 code of the official Kinetix.exe. If yours is different, don’t open it.', 'Este es el código SHA-256 del Kinetix.exe oficial. Si el tuyo es distinto, no lo abras.'],
   i1: ['Need help?', '¿Necesitas ayuda?'], i2: ['Open a ticket in our server.', 'Abre un ticket en nuestro servidor.'], i3: ['Join the Discord', 'Entrar al Discord'],
   pie: ['Not affiliated with Microsoft, Valve, Epic Games, Riot Games or any other game company.', 'Sin relación con Microsoft, Valve, Epic Games, Riot Games ni ninguna otra empresa de juegos.']
 };
-const ALT = { uso: ['Kinetix listing apps with their CPU, RAM and GPU use and a Close button', 'Kinetix con la lista de apps, su uso de CPU, RAM y GPU y un botón Cerrar'], optimizar: ['The Optimize page with Run and Revert buttons', 'La página Optimizar con botones Ejecutar y Revertir'] };
+const ALT = { uso: ['Kinetix listing apps with their CPU, RAM and GPU use and a Close button', 'Kinetix con la lista de apps, su uso de CPU, RAM y GPU y un botón Cerrar'], optimizar: ['The Optimize page with a button for each fix', 'La página Optimizar con un botón para cada ajuste'] };
 const $$ = s => document.querySelectorAll(s);
 let es = (navigator.language || 'en').startsWith('es');
 function pintar() {
   document.documentElement.lang = es ? 'es' : 'en';
   $$('[data-t]').forEach(e => e.textContent = T[e.dataset.t][+es]);
   $$('[data-f]').forEach(e => { e.src = e.dataset.f + (es ? '-es' : '-en') + '.webp'; e.alt = ALT[e.dataset.f][+es]; });
+  $$('.priv').forEach(a => a.href = 'legal.html#' + (es ? 'privacidad' : 'privacy'));
+  $$('.term').forEach(a => a.href = 'legal.html#' + (es ? 'terminos' : 'terms'));
   document.getElementById('idioma').textContent = es ? 'English' : 'Español';
 }
 document.getElementById('idioma').onclick = () => { es = !es; pintar(); };
 pintar();
-// En GitHub Pages se descarga el .exe adjunto a la versión v1.0.0 (Releases). En otro hosting, el que está junto a esta página.
+// En GitHub Pages se descarga el .exe adjunto a la versión (Releases), con el nombre exacto Kinetix.exe. En otro hosting, el que está junto a esta página.
 const { hostname, pathname } = location;
 const descarga = hostname.endsWith('.github.io')
   ? `https://github.com/${hostname.split('.')[0]}/${pathname.split('/')[1] || hostname}/releases/download/v${VERSION}/Kinetix.exe`
