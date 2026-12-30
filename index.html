@@ -64,6 +64,7 @@ ol li::marker{font-weight:800}
 .avisos p{margin-top:9px}
 .avisos a{color:var(--amarillo)}
 code{display:block;margin-top:10px;font:500 14px/1.5 Consolas,monospace;color:var(--suave);overflow-wrap:anywhere}
+.autores{display:flex;flex-wrap:wrap;align-items:center;gap:10px 11px;max-width:1160px;margin-top:100px}.autores img{width:48px;height:48px;border-radius:50%}.autores b{color:#fff;font-weight:700}.autores+footer.c{margin-top:32px}
 footer.c{display:flex;flex-wrap:wrap;gap:12px 30px;justify-content:space-between;margin:100px auto 0;padding-block:28px;border-top:1px solid var(--borde);color:var(--suave);font-size:15px}
 footer nav{display:flex;gap:22px}footer a{color:inherit}
 @media(max-width:820px){
@@ -115,6 +116,7 @@ footer nav{display:flex;gap:22px}footer a{color:inherit}
     <div><h3 data-t="i1"></h3><p><span data-t="i2"></span> <a href="https://discord.gg/4r8xmn62BQ" data-t="i3"></a></p></div>
   </section>
 </main>
+<p class="c autores"><span data-t="por"></span><img src="gordinho.webp" alt="" width="48" height="48" loading="lazy"><b>gordinho</b><span data-t="y"></span><img src="gizmo.webp" alt="" width="48" height="48" loading="lazy"><b>Gizmo</b></p>
 <footer class="c"><span>© 2027 Kinetix</span><nav><a class="term" data-t="terminos"></a><a class="priv" data-t="privacidad"></a></nav><span data-t="pie"></span></footer>
 <script>
 // Al sacar una versión nueva, cambia estas dos líneas, el título y el código SHA-256 de más arriba
@@ -141,6 +143,7 @@ const T = {
   f1: ['What it connects to', 'A qué se conecta'],
   f2: ['You can use Kinetix without an account. If you sign in, it connects to Discord, or to Firebase (by Google) if you use an email. It also goes online to get game covers from the Steam, Microsoft and Epic stores, and when you run the ping test.', 'Puedes usar Kinetix sin cuenta. Si inicias sesión, se conecta con Discord, o con Firebase (de Google) si usas un correo. También usa internet para traer portadas de juegos de las tiendas de Steam, Microsoft y Epic, y cuando haces el test de ping.'],
   f3: ['Read the privacy policy', 'Leer la privacidad'], terminos: ['Terms', 'Términos'], privacidad: ['Privacy', 'Privacidad'],
+  por: ['By', 'Por'], y: ['and', 'y'],
   g1: ['Check your file', 'Comprueba tu archivo'],
   g2: ['This is the SHA-256 code of the official Kinetix.exe. If yours is different, don’t open it.', 'Este es el código SHA-256 del Kinetix.exe oficial. Si el tuyo es distinto, no lo abras.'],
   i1: ['Need help?', '¿Necesitas ayuda?'], i2: ['Open a ticket in our server.', 'Abre un ticket en nuestro servidor.'], i3: ['Join the Discord', 'Entrar al Discord'],
